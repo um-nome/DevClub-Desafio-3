@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 400;
+}
+
+@media (orientation: portrait) {
+
+    header {
+        margin: 2vh 0 0 2.5vw;
+        width: 95vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.075);
+        border-radius: 12.5px;
+    }
+
+    a {
+        font-size: 7vw;
+        color: rgba(93, 93, 125, 1);
+        cursor: pointer;
+    }
+
+    h1 {
+        margin: 3vh 0 1.5vh 0;
+        text-align: center;
+        font-size: 10vw;
+        color: rgba(93, 93, 125, 1);
+    }
+
+    p {
+        text-align: center;
+        font-size: 5vw;
+        color: rgba(93, 93, 125, 1);
+    }
+
+    button {
+        margin: 3vh 0 3vh 12.5vw;
+        width: 75vw;
+        height: 11vh;
+        background-color: rgba(148, 153, 234, 1);
+        border: none;
+        border-radius: 20px;
+        color: rgba(255, 255, 255, 1);
+        font-size: 7.5vw;
+        cursor: pointer;
+    }
+
+    img {
+        margin: 0 0 3vh 5%;
+        width: 90%;
+        height: auto;
+    }
+
+}
+
+@media (orientation: landscape) {
+
+    header {
+        margin: 1.25vh 0 0 7.5vw;
+        width: 85vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.075);
+        border-radius: 12.5px;
+    }
+
+    a {
+        font-size: 3.25vw;
+        color: rgba(93, 93, 125, 1);
+        cursor: pointer;
+    }
+
+    main {
+        display: flex;
+    }
+
+    h1 {
+        margin: 12.5vh 0 1.5vh 2.5vw;
+        text-align: left;
+        font-size: 5vw;
+        color: rgba(93, 93, 125, 1);
+    }
+
+    p {
+        margin-left: 2.5vw;
+        width: 50vw;
+        text-align: left;
+        font-size: 2.5vw;
+        color: rgba(93, 93, 125, 1);
+    }
+
+    button {
+        margin: 3vh 0 0 2.5vw;
+        width: 25vw;
+        height: 15vh;
+        background-color: rgba(148, 153, 234, 1);
+        border: none;
+        border-radius: 20px;
+        color: rgba(255, 255, 255, 1);
+        font-size: 3.75vw;
+        cursor: pointer;
+    }
+
+    img {
+        margin: 3vh 0 3vh 2.5vw;
+        width: 32.5%;
+        height: auto;
+    }
+
+}
